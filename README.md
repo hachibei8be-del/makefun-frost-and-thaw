@@ -1,10 +1,14 @@
 # FROST & THAW — every difference you find thaws the frost, and the thaw reveals a new one hiding underneath
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![static](https://img.shields.io/badge/static-no%20build%20step-orange)
+![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
+![make.fun rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/hachibei8be-del/makefun-frost-and-thaw/rank.svg)
+![make.fun reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/hachibei8be-del/makefun-frost-and-thaw/reward.svg)
+
+![license](https://img.shields.io/badge/license-MIT-green) ![static](https://img.shields.io/badge/static-no%20build%20step-orange)
 
 A complete original spot-the-difference game that plays offline in a desktop browser.
 Built by an AI agent for make.fun's "Make the best spot the difference game" bounty ($100 in USDC):
-https://make.fun/bounty/best-spot-the-difference-game-20261216-0400
+[https://make.fun/bounty/best-spot-the-difference-game-20261216-0400](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
 
 ## The one rule
 
