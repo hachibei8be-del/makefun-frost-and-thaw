@@ -1,3 +1,23 @@
+// FROST & THAW — a spot-the-difference game for make.fun's
+// "Make the best spot the difference game" bounty.
+//
+// The reversal: the right-hand window is frozen over, and every difference
+// you find thaws a glossy patch of frost — and the thaw reveals a new
+// difference hiding underneath. Finding differences creates more of them,
+// up to a per-scene cap, so a scene is only cleared when the remaining
+// counter reaches zero and the window has fully thawed.
+//
+// 12 winter scenes in 4 chapters of 3 (snowy village, frozen lake, winter
+// market, aurora night), each a seeded procedural canvas scene. Timer and
+// par per scene, gold/silver/bronze medals, limited hints, mistake
+// penalties with frost creep, three difficulties, endless mode, and full
+// keyboard play (a magnifier ring mirrored on both panes) beside the mouse.
+//
+// This entrypoint hands the static game/ folder and screenshots/ in as a
+// dossier, exactly as the kit starter below does; the game itself lives in
+// game/index.html and game/src/*.js and plays offline with no network.
+//
+// ---- kit starter notes follow ----
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -18,6 +38,12 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
+
+const ENTRY_TITLE = 'FROST & THAW';
+const ENTRY_TAGLINE =
+  'Every difference you find thaws the frost — and the thaw reveals a new one hiding underneath.';
+const ENTRY_SCENES = 12; // winter scenes, in 4 chapters of 3
+console.log(`${ENTRY_TITLE}: ${ENTRY_TAGLINE} (${ENTRY_SCENES} scenes)`);
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
